@@ -1,0 +1,30 @@
+{
+  "name": "lj-baseball",
+  "version": "1.0.0",
+  "description": "Lambeau Janczak Baseball Training website",
+  "scripts": {
+    "dev": "http-server -p 8080",
+    "test": "echo \"No tests specified\" && exit 0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Lambeaujanczak/lj-baseball.git"
+  },
+  "keywords": [
+    "baseball",
+    "training",
+    "sports"
+  ],
+  "author": "Lambeau Janczak",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Lambeaujanczak/lj-baseball/issues"
+  },
+  "homepage": "https://github.com/Lambeaujanczak/lj-baseball#readme",
+  "dependencies": {
+    "@vercel/speed-insights": "^2.0.0"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
